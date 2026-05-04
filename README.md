@@ -1,4 +1,4 @@
-# ImageRecognition_DeepLearning
+# CNN-Image-Recognition-Analysis
 
 A Deep Learning project focused on image recognition using Convolutional Neural Networks (CNNs), with a detailed analysis and comparison of major architectures including VGGNet, ResNet, and GoogLeNet (Inception).
 
